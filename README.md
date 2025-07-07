@@ -10,12 +10,6 @@ Chickle Corps,This is the main website which connects our other two services cha
 [Chickle Corps](https://chicklecorps.netlify.app/)
 
 
-
-## AI usage
-
-    ● Gemini-1.5-flash (Previous)
-
-    ● Gemini-2.5-pro (Current)
 ## Frontend
 
     ● HTML
