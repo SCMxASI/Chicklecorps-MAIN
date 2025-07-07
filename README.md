@@ -7,7 +7,7 @@ Chickle Corps,This is the main website which connects our other two services cha
 
 ## Demo
 
-https://chicklelegalalassistai.netlify.app
+[chickle ai](https://chicklelegalassistai.netlify.app/)
 
 
 
