@@ -9,7 +9,10 @@ A chatbot that answers general legal questions.
 - Custom Flask web UI
 - Model: `nvidia/nemotron-3-ultra-550b-a55b:free`
 
+**Live:** https://chicklelegalassistai.netlify.app
+
 **Code:** https://github.com/SCMxASI/General-Legal-AI-GROQ
+
 
 ### 2. Chickle: Contract Analyzer
 Upload a contract as a PDF and get its key clauses extracted.
@@ -18,6 +21,8 @@ Upload a contract as a PDF and get its key clauses extracted.
 - Custom Flask web UI
 - Model: `nvidia/nemotron-3.5-lightning:free`
 - Tested on 8 contracts: key clauses extracted correctly in 6 of 8
+
+**Live:** https://chicklelegalcontractanalyzer.netlify.app
 
 **Code:** https://github.com/SCMxASI/Chickle-Contract_Analyzer-GROQ
 
